@@ -21,8 +21,9 @@ grain alcohol), cap, and shake 30 seconds until clear.
 
 Maceration: rest the bottle 14 days in a dark cupboard, shaking
 gently once a day. The citrus sparkle settles into the cedar and
-incense by week two. Decant into a spray bottle, leaving any
-sediment behind. Best within 12 months.
+incense by week two; if it smells sharp, give it a third week.
+Decant into a spray bottle, leaving sediment behind. Use within
+12 months, stored away from heat and sunlight.
 
 Patch test: spray once on the inner forearm and wait 24 hours
 before wider use; citrus and mint oils can irritate sensitive
