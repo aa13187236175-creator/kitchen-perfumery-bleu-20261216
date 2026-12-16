@@ -19,11 +19,9 @@ Weigh into a clean glass bottle on a 0.1 g scale:
 Oils total 14.0 g. Add 70 g perfumer's alcohol (or 190-proof
 grain alcohol), cap, and shake 30 seconds until clear.
 
-Maceration: rest the bottle 14 days in a dark cupboard, shaking
-gently once a day. The citrus sparkle settles into the cedar and
-incense by week two; if it smells sharp, give it a third week.
-Decant into a spray bottle, leaving sediment behind. Use within
-12 months, stored away from heat and sunlight.
+Maceration: rest 14 days in a dark cupboard, shaking gently once
+a day; if it smells sharp, give it a third week. Decant into a
+spray bottle, leaving sediment behind. Use within 12 months.
 
 Patch test: spray once on the inner forearm and wait 24 hours
 before wider use; citrus and mint oils can irritate sensitive
